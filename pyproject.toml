@@ -1,0 +1,7 @@
+[project]
+name = "linux-face-id"
+version = "0.1.0"
+description = "Face id for Linux."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
